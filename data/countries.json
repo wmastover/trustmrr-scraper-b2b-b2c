@@ -1,0 +1,546 @@
+[
+  {
+    "name": "United States",
+    "code": "us",
+    "url": "https://trustmrr.com/country/us",
+    "total_revenue": 996271360.0,
+    "total_revenue_formatted": "$996,271,360",
+    "startup_count": 244
+  },
+  {
+    "name": "Poland",
+    "code": "pl",
+    "url": "https://trustmrr.com/country/pl",
+    "total_revenue": 83479852.0,
+    "total_revenue_formatted": "$83,479,852",
+    "startup_count": 23
+  },
+  {
+    "name": "France",
+    "code": "fr",
+    "url": "https://trustmrr.com/country/fr",
+    "total_revenue": 22522474.0,
+    "total_revenue_formatted": "$22,522,474",
+    "startup_count": 107
+  },
+  {
+    "name": "United Kingdom",
+    "code": "gb",
+    "url": "https://trustmrr.com/country/gb",
+    "total_revenue": 7762585.0,
+    "total_revenue_formatted": "$7,762,585",
+    "startup_count": 81
+  },
+  {
+    "name": "Singapore",
+    "code": "sg",
+    "url": "https://trustmrr.com/country/sg",
+    "total_revenue": 4780421.0,
+    "total_revenue_formatted": "$4,780,421",
+    "startup_count": 25
+  },
+  {
+    "name": "Canada",
+    "code": "ca",
+    "url": "https://trustmrr.com/country/ca",
+    "total_revenue": 4021769.0,
+    "total_revenue_formatted": "$4,021,769",
+    "startup_count": 37
+  },
+  {
+    "name": "Netherlands",
+    "code": "nl",
+    "url": "https://trustmrr.com/country/nl",
+    "total_revenue": 2826787.0,
+    "total_revenue_formatted": "$2,826,787",
+    "startup_count": 21
+  },
+  {
+    "name": "Estonia",
+    "code": "ee",
+    "url": "https://trustmrr.com/country/ee",
+    "total_revenue": 2675584.0,
+    "total_revenue_formatted": "$2,675,584",
+    "startup_count": 15
+  },
+  {
+    "name": "Lithuania",
+    "code": "lt",
+    "url": "https://trustmrr.com/country/lt",
+    "total_revenue": 1574607.0,
+    "total_revenue_formatted": "$1,574,607",
+    "startup_count": 9
+  },
+  {
+    "name": "Nepal",
+    "code": "np",
+    "url": "https://trustmrr.com/country/np",
+    "total_revenue": 1458207.0,
+    "total_revenue_formatted": "$1,458,207",
+    "startup_count": 2
+  },
+  {
+    "name": "Spain",
+    "code": "es",
+    "url": "https://trustmrr.com/country/es",
+    "total_revenue": 1448895.0,
+    "total_revenue_formatted": "$1,448,895",
+    "startup_count": 29
+  },
+  {
+    "name": "Türkiye",
+    "code": "tr",
+    "url": "https://trustmrr.com/country/tr",
+    "total_revenue": 1338653.0,
+    "total_revenue_formatted": "$1,338,653",
+    "startup_count": 9
+  },
+  {
+    "name": "Australia",
+    "code": "au",
+    "url": "https://trustmrr.com/country/au",
+    "total_revenue": 1077564.0,
+    "total_revenue_formatted": "$1,077,564",
+    "startup_count": 26
+  },
+  {
+    "name": "Ukraine",
+    "code": "ua",
+    "url": "https://trustmrr.com/country/ua",
+    "total_revenue": 998967.0,
+    "total_revenue_formatted": "$998,967",
+    "startup_count": 4
+  },
+  {
+    "name": "India",
+    "code": "in",
+    "url": "https://trustmrr.com/country/in",
+    "total_revenue": 988305.0,
+    "total_revenue_formatted": "$988,305",
+    "startup_count": 79
+  },
+  {
+    "name": "Portugal",
+    "code": "pt",
+    "url": "https://trustmrr.com/country/pt",
+    "total_revenue": 842583.0,
+    "total_revenue_formatted": "$842,583",
+    "startup_count": 14
+  },
+  {
+    "name": "Germany",
+    "code": "de",
+    "url": "https://trustmrr.com/country/de",
+    "total_revenue": 722210.0,
+    "total_revenue_formatted": "$722,210",
+    "startup_count": 47
+  },
+  {
+    "name": "Italy",
+    "code": "it",
+    "url": "https://trustmrr.com/country/it",
+    "total_revenue": 651505.0,
+    "total_revenue_formatted": "$651,505",
+    "startup_count": 10
+  },
+  {
+    "name": "Sweden",
+    "code": "se",
+    "url": "https://trustmrr.com/country/se",
+    "total_revenue": 555241.0,
+    "total_revenue_formatted": "$555,241",
+    "startup_count": 9
+  },
+  {
+    "name": "United Arab Emirates",
+    "code": "ae",
+    "url": "https://trustmrr.com/country/ae",
+    "total_revenue": 542950.0,
+    "total_revenue_formatted": "$542,950",
+    "startup_count": 7
+  },
+  {
+    "name": "Greece",
+    "code": "gr",
+    "url": "https://trustmrr.com/country/gr",
+    "total_revenue": 530393.0,
+    "total_revenue_formatted": "$530,393",
+    "startup_count": 4
+  },
+  {
+    "name": "Czechia",
+    "code": "cz",
+    "url": "https://trustmrr.com/country/cz",
+    "total_revenue": 491902.0,
+    "total_revenue_formatted": "$491,902",
+    "startup_count": 5
+  },
+  {
+    "name": "New Zealand",
+    "code": "nz",
+    "url": "https://trustmrr.com/country/nz",
+    "total_revenue": 468526.0,
+    "total_revenue_formatted": "$468,526",
+    "startup_count": 2
+  },
+  {
+    "name": "Mexico",
+    "code": "mx",
+    "url": "https://trustmrr.com/country/mx",
+    "total_revenue": 382674.0,
+    "total_revenue_formatted": "$382,674",
+    "startup_count": 12
+  },
+  {
+    "name": "Israel",
+    "code": "il",
+    "url": "https://trustmrr.com/country/il",
+    "total_revenue": 263970.0,
+    "total_revenue_formatted": "$263,970",
+    "startup_count": 2
+  },
+  {
+    "name": "Brazil",
+    "code": "br",
+    "url": "https://trustmrr.com/country/br",
+    "total_revenue": 195413.0,
+    "total_revenue_formatted": "$195,413",
+    "startup_count": 14
+  },
+  {
+    "name": "Hong Kong SAR China",
+    "code": "hk",
+    "url": "https://trustmrr.com/country/hk",
+    "total_revenue": 183595.0,
+    "total_revenue_formatted": "$183,595",
+    "startup_count": 16
+  },
+  {
+    "name": "Romania",
+    "code": "ro",
+    "url": "https://trustmrr.com/country/ro",
+    "total_revenue": 175860.0,
+    "total_revenue_formatted": "$175,860",
+    "startup_count": 22
+  },
+  {
+    "name": "Ireland",
+    "code": "ie",
+    "url": "https://trustmrr.com/country/ie",
+    "total_revenue": 142796.0,
+    "total_revenue_formatted": "$142,796",
+    "startup_count": 9
+  },
+  {
+    "name": "Armenia",
+    "code": "am",
+    "url": "https://trustmrr.com/country/am",
+    "total_revenue": 130172.0,
+    "total_revenue_formatted": "$130,172",
+    "startup_count": 5
+  },
+  {
+    "name": "Hungary",
+    "code": "hu",
+    "url": "https://trustmrr.com/country/hu",
+    "total_revenue": 108233.0,
+    "total_revenue_formatted": "$108,233",
+    "startup_count": 7
+  },
+  {
+    "name": "Norway",
+    "code": "no",
+    "url": "https://trustmrr.com/country/no",
+    "total_revenue": 105293.0,
+    "total_revenue_formatted": "$105,293",
+    "startup_count": 4
+  },
+  {
+    "name": "Vietnam",
+    "code": "vn",
+    "url": "https://trustmrr.com/country/vn",
+    "total_revenue": 103980.0,
+    "total_revenue_formatted": "$103,980",
+    "startup_count": 13
+  },
+  {
+    "name": "Switzerland",
+    "code": "ch",
+    "url": "https://trustmrr.com/country/ch",
+    "total_revenue": 75580.0,
+    "total_revenue_formatted": "$75,580",
+    "startup_count": 10
+  },
+  {
+    "name": "Thailand",
+    "code": "th",
+    "url": "https://trustmrr.com/country/th",
+    "total_revenue": 71247.0,
+    "total_revenue_formatted": "$71,247",
+    "startup_count": 3
+  },
+  {
+    "name": "Moldova",
+    "code": "md",
+    "url": "https://trustmrr.com/country/md",
+    "total_revenue": 67951.0,
+    "total_revenue_formatted": "$67,951",
+    "startup_count": 1
+  },
+  {
+    "name": "Bulgaria",
+    "code": "bg",
+    "url": "https://trustmrr.com/country/bg",
+    "total_revenue": 63258.0,
+    "total_revenue_formatted": "$63,258",
+    "startup_count": 5
+  },
+  {
+    "name": "Colombia",
+    "code": "co",
+    "url": "https://trustmrr.com/country/co",
+    "total_revenue": 55124.0,
+    "total_revenue_formatted": "$55,124",
+    "startup_count": 1
+  },
+  {
+    "name": "Austria",
+    "code": "at",
+    "url": "https://trustmrr.com/country/at",
+    "total_revenue": 38905.0,
+    "total_revenue_formatted": "$38,905",
+    "startup_count": 6
+  },
+  {
+    "name": "Bangladesh",
+    "code": "bd",
+    "url": "https://trustmrr.com/country/bd",
+    "total_revenue": 38739.0,
+    "total_revenue_formatted": "$38,739",
+    "startup_count": 6
+  },
+  {
+    "name": "Finland",
+    "code": "fi",
+    "url": "https://trustmrr.com/country/fi",
+    "total_revenue": 37458.0,
+    "total_revenue_formatted": "$37,458",
+    "startup_count": 3
+  },
+  {
+    "name": "Japan",
+    "code": "jp",
+    "url": "https://trustmrr.com/country/jp",
+    "total_revenue": 29864.0,
+    "total_revenue_formatted": "$29,864",
+    "startup_count": 3
+  },
+  {
+    "name": "Georgia",
+    "code": "ge",
+    "url": "https://trustmrr.com/country/ge",
+    "total_revenue": 27523.0,
+    "total_revenue_formatted": "$27,523",
+    "startup_count": 1
+  },
+  {
+    "name": "Malaysia",
+    "code": "my",
+    "url": "https://trustmrr.com/country/my",
+    "total_revenue": 22400.0,
+    "total_revenue_formatted": "$22,400",
+    "startup_count": 7
+  },
+  {
+    "name": "Malta",
+    "code": "mt",
+    "url": "https://trustmrr.com/country/mt",
+    "total_revenue": 14136.0,
+    "total_revenue_formatted": "$14,136",
+    "startup_count": 1
+  },
+  {
+    "name": "Pakistan",
+    "code": "pk",
+    "url": "https://trustmrr.com/country/pk",
+    "total_revenue": 13233.0,
+    "total_revenue_formatted": "$13,233",
+    "startup_count": 6
+  },
+  {
+    "name": "Azerbaijan",
+    "code": "az",
+    "url": "https://trustmrr.com/country/az",
+    "total_revenue": 11504.0,
+    "total_revenue_formatted": "$11,504",
+    "startup_count": 2
+  },
+  {
+    "name": "Indonesia",
+    "code": "id",
+    "url": "https://trustmrr.com/country/id",
+    "total_revenue": 8888.0,
+    "total_revenue_formatted": "$8,888",
+    "startup_count": 7
+  },
+  {
+    "name": "South Africa",
+    "code": "za",
+    "url": "https://trustmrr.com/country/za",
+    "total_revenue": 7495.0,
+    "total_revenue_formatted": "$7,495",
+    "startup_count": 2
+  },
+  {
+    "name": "Argentina",
+    "code": "ar",
+    "url": "https://trustmrr.com/country/ar",
+    "total_revenue": 6690.0,
+    "total_revenue_formatted": "$6,690",
+    "startup_count": 4
+  },
+  {
+    "name": "Albania",
+    "code": "al",
+    "url": "https://trustmrr.com/country/al",
+    "total_revenue": 6625.0,
+    "total_revenue_formatted": "$6,625",
+    "startup_count": 1
+  },
+  {
+    "name": "South Korea",
+    "code": "kr",
+    "url": "https://trustmrr.com/country/kr",
+    "total_revenue": 5357.0,
+    "total_revenue_formatted": "$5,357",
+    "startup_count": 1
+  },
+  {
+    "name": "Slovenia",
+    "code": "si",
+    "url": "https://trustmrr.com/country/si",
+    "total_revenue": 3743.0,
+    "total_revenue_formatted": "$3,743",
+    "startup_count": 2
+  },
+  {
+    "name": "Nigeria",
+    "code": "ng",
+    "url": "https://trustmrr.com/country/ng",
+    "total_revenue": 3582.0,
+    "total_revenue_formatted": "$3,582",
+    "startup_count": 2
+  },
+  {
+    "name": "Slovakia",
+    "code": "sk",
+    "url": "https://trustmrr.com/country/sk",
+    "total_revenue": 2807.0,
+    "total_revenue_formatted": "$2,807",
+    "startup_count": 3
+  },
+  {
+    "name": "Belgium",
+    "code": "be",
+    "url": "https://trustmrr.com/country/be",
+    "total_revenue": 2741.0,
+    "total_revenue_formatted": "$2,741",
+    "startup_count": 7
+  },
+  {
+    "name": "Denmark",
+    "code": "dk",
+    "url": "https://trustmrr.com/country/dk",
+    "total_revenue": 1524.0,
+    "total_revenue_formatted": "$1,524",
+    "startup_count": 6
+  },
+  {
+    "name": "Luxembourg",
+    "code": "lu",
+    "url": "https://trustmrr.com/country/lu",
+    "total_revenue": 1222.0,
+    "total_revenue_formatted": "$1,222",
+    "startup_count": 1
+  },
+  {
+    "name": "Ghana",
+    "code": "gh",
+    "url": "https://trustmrr.com/country/gh",
+    "total_revenue": 605.0,
+    "total_revenue_formatted": "$605",
+    "startup_count": 2
+  },
+  {
+    "name": "Serbia",
+    "code": "rs",
+    "url": "https://trustmrr.com/country/rs",
+    "total_revenue": 562.0,
+    "total_revenue_formatted": "$562",
+    "startup_count": 1
+  },
+  {
+    "name": "Tunisia",
+    "code": "tn",
+    "url": "https://trustmrr.com/country/tn",
+    "total_revenue": 415.0,
+    "total_revenue_formatted": "$415",
+    "startup_count": 1
+  },
+  {
+    "name": "Kosovo",
+    "code": "xk",
+    "url": "https://trustmrr.com/country/xk",
+    "total_revenue": 245.0,
+    "total_revenue_formatted": "$245",
+    "startup_count": 1
+  },
+  {
+    "name": "Ethiopia",
+    "code": "et",
+    "url": "https://trustmrr.com/country/et",
+    "total_revenue": 221.0,
+    "total_revenue_formatted": "$221",
+    "startup_count": 1
+  },
+  {
+    "name": "Zambia",
+    "code": "zm",
+    "url": "https://trustmrr.com/country/zm",
+    "total_revenue": 179.0,
+    "total_revenue_formatted": "$179",
+    "startup_count": 1
+  },
+  {
+    "name": "Cyprus",
+    "code": "cy",
+    "url": "https://trustmrr.com/country/cy",
+    "total_revenue": 120.0,
+    "total_revenue_formatted": "$120",
+    "startup_count": 2
+  },
+  {
+    "name": "Maldives",
+    "code": "mv",
+    "url": "https://trustmrr.com/country/mv",
+    "total_revenue": 117.0,
+    "total_revenue_formatted": "$117",
+    "startup_count": 1
+  },
+  {
+    "name": "Croatia",
+    "code": "hr",
+    "url": "https://trustmrr.com/country/hr",
+    "total_revenue": 41.0,
+    "total_revenue_formatted": "$41",
+    "startup_count": 1
+  },
+  {
+    "name": "Kenya",
+    "code": "ke",
+    "url": "https://trustmrr.com/country/ke",
+    "total_revenue": 24.0,
+    "total_revenue_formatted": "$24",
+    "startup_count": 1
+  }
+]

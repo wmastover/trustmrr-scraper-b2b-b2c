@@ -1,0 +1,549 @@
+{
+  "total_startups": 1244,
+  "total_revenue": 18507176.0,
+  "total_mrr": 0.0,
+  "startups_with_website": 1244,
+  "website_coverage_percent": 100.0,
+  "countries_count": 68,
+  "categories_count": 31,
+  "by_country": {
+    "United States": {
+      "count": 288,
+      "total_revenue": 11833783.0,
+      "total_mrr": 0.0
+    },
+    "Poland": {
+      "count": 29,
+      "total_revenue": 2768152.0,
+      "total_mrr": 0.0
+    },
+    "France": {
+      "count": 140,
+      "total_revenue": 1405725.0,
+      "total_mrr": 0.0
+    },
+    "United Kingdom": {
+      "count": 105,
+      "total_revenue": 256135.0,
+      "total_mrr": 0.0
+    },
+    "Singapore": {
+      "count": 32,
+      "total_revenue": 148234.0,
+      "total_mrr": 0.0
+    },
+    "Canada": {
+      "count": 48,
+      "total_revenue": 248591.0,
+      "total_mrr": 0.0
+    },
+    "Netherlands": {
+      "count": 27,
+      "total_revenue": 58525.0,
+      "total_mrr": 0.0
+    },
+    "Estonia": {
+      "count": 15,
+      "total_revenue": 98065.0,
+      "total_mrr": 0.0
+    },
+    "Lithuania": {
+      "count": 12,
+      "total_revenue": 181938.0,
+      "total_mrr": 0.0
+    },
+    "Nepal": {
+      "count": 2,
+      "total_revenue": 614095.0,
+      "total_mrr": 0.0
+    },
+    "Spain": {
+      "count": 34,
+      "total_revenue": 96785.0,
+      "total_mrr": 0.0
+    },
+    "Türkiye": {
+      "count": 9,
+      "total_revenue": 119793.0,
+      "total_mrr": 0.0
+    },
+    "Australia": {
+      "count": 33,
+      "total_revenue": 104330.0,
+      "total_mrr": 0.0
+    },
+    "Ukraine": {
+      "count": 4,
+      "total_revenue": 101775.0,
+      "total_mrr": 0.0
+    },
+    "India": {
+      "count": 95,
+      "total_revenue": 43298.0,
+      "total_mrr": 0.0
+    },
+    "Portugal": {
+      "count": 19,
+      "total_revenue": 22932.0,
+      "total_mrr": 0.0
+    },
+    "Germany": {
+      "count": 56,
+      "total_revenue": 42662.0,
+      "total_mrr": 0.0
+    },
+    "Italy": {
+      "count": 19,
+      "total_revenue": 15406.0,
+      "total_mrr": 0.0
+    },
+    "Sweden": {
+      "count": 9,
+      "total_revenue": 74543.0,
+      "total_mrr": 0.0
+    },
+    "United Arab Emirates": {
+      "count": 9,
+      "total_revenue": 40130.0,
+      "total_mrr": 0.0
+    },
+    "Greece": {
+      "count": 5,
+      "total_revenue": 14140.0,
+      "total_mrr": 0.0
+    },
+    "Czechia": {
+      "count": 7,
+      "total_revenue": 12074.0,
+      "total_mrr": 0.0
+    },
+    "New Zealand": {
+      "count": 3,
+      "total_revenue": 25098.0,
+      "total_mrr": 0.0
+    },
+    "Mexico": {
+      "count": 15,
+      "total_revenue": 13955.0,
+      "total_mrr": 0.0
+    },
+    "Israel": {
+      "count": 2,
+      "total_revenue": 5744.0,
+      "total_mrr": 0.0
+    },
+    "Brazil": {
+      "count": 19,
+      "total_revenue": 16376.0,
+      "total_mrr": 0.0
+    },
+    "Hong Kong SAR China": {
+      "count": 19,
+      "total_revenue": 26394.0,
+      "total_mrr": 0.0
+    },
+    "Romania": {
+      "count": 29,
+      "total_revenue": 17224.0,
+      "total_mrr": 0.0
+    },
+    "Ireland": {
+      "count": 10,
+      "total_revenue": 6873.0,
+      "total_mrr": 0.0
+    },
+    "Armenia": {
+      "count": 5,
+      "total_revenue": 4745.0,
+      "total_mrr": 0.0
+    },
+    "Hungary": {
+      "count": 8,
+      "total_revenue": 9212.0,
+      "total_mrr": 0.0
+    },
+    "Norway": {
+      "count": 4,
+      "total_revenue": 7292.0,
+      "total_mrr": 0.0
+    },
+    "Vietnam": {
+      "count": 13,
+      "total_revenue": 20233.0,
+      "total_mrr": 0.0
+    },
+    "Switzerland": {
+      "count": 10,
+      "total_revenue": 14981.0,
+      "total_mrr": 0.0
+    },
+    "Thailand": {
+      "count": 3,
+      "total_revenue": 4174.0,
+      "total_mrr": 0.0
+    },
+    "Moldova": {
+      "count": 1,
+      "total_revenue": 3711.0,
+      "total_mrr": 0.0
+    },
+    "Bulgaria": {
+      "count": 6,
+      "total_revenue": 200.0,
+      "total_mrr": 0.0
+    },
+    "Colombia": {
+      "count": 1,
+      "total_revenue": 0.0,
+      "total_mrr": 0.0
+    },
+    "Austria": {
+      "count": 7,
+      "total_revenue": 931.0,
+      "total_mrr": 0.0
+    },
+    "Bangladesh": {
+      "count": 7,
+      "total_revenue": 2955.0,
+      "total_mrr": 0.0
+    },
+    "Finland": {
+      "count": 4,
+      "total_revenue": 2374.0,
+      "total_mrr": 0.0
+    },
+    "Japan": {
+      "count": 3,
+      "total_revenue": 2139.0,
+      "total_mrr": 0.0
+    },
+    "Georgia": {
+      "count": 1,
+      "total_revenue": 2125.0,
+      "total_mrr": 0.0
+    },
+    "Malaysia": {
+      "count": 10,
+      "total_revenue": 617.0,
+      "total_mrr": 0.0
+    },
+    "Malta": {
+      "count": 1,
+      "total_revenue": 6936.0,
+      "total_mrr": 0.0
+    },
+    "Pakistan": {
+      "count": 10,
+      "total_revenue": 995.0,
+      "total_mrr": 0.0
+    },
+    "Azerbaijan": {
+      "count": 2,
+      "total_revenue": 2742.0,
+      "total_mrr": 0.0
+    },
+    "Indonesia": {
+      "count": 7,
+      "total_revenue": 354.0,
+      "total_mrr": 0.0
+    },
+    "South Africa": {
+      "count": 2,
+      "total_revenue": 889.0,
+      "total_mrr": 0.0
+    },
+    "Argentina": {
+      "count": 5,
+      "total_revenue": 1188.0,
+      "total_mrr": 0.0
+    },
+    "Albania": {
+      "count": 1,
+      "total_revenue": 888.0,
+      "total_mrr": 0.0
+    },
+    "South Korea": {
+      "count": 1,
+      "total_revenue": 784.0,
+      "total_mrr": 0.0
+    },
+    "Slovenia": {
+      "count": 2,
+      "total_revenue": 1589.0,
+      "total_mrr": 0.0
+    },
+    "Nigeria": {
+      "count": 2,
+      "total_revenue": 269.0,
+      "total_mrr": 0.0
+    },
+    "Slovakia": {
+      "count": 3,
+      "total_revenue": 453.0,
+      "total_mrr": 0.0
+    },
+    "Belgium": {
+      "count": 9,
+      "total_revenue": 993.0,
+      "total_mrr": 0.0
+    },
+    "Denmark": {
+      "count": 8,
+      "total_revenue": 133.0,
+      "total_mrr": 0.0
+    },
+    "Luxembourg": {
+      "count": 1,
+      "total_revenue": 0.0,
+      "total_mrr": 0.0
+    },
+    "Ghana": {
+      "count": 2,
+      "total_revenue": 56.0,
+      "total_mrr": 0.0
+    },
+    "Serbia": {
+      "count": 1,
+      "total_revenue": 69.0,
+      "total_mrr": 0.0
+    },
+    "Tunisia": {
+      "count": 1,
+      "total_revenue": 5.0,
+      "total_mrr": 0.0
+    },
+    "Kosovo": {
+      "count": 1,
+      "total_revenue": 53.0,
+      "total_mrr": 0.0
+    },
+    "Ethiopia": {
+      "count": 1,
+      "total_revenue": 42.0,
+      "total_mrr": 0.0
+    },
+    "Zambia": {
+      "count": 1,
+      "total_revenue": 43.0,
+      "total_mrr": 0.0
+    },
+    "Cyprus": {
+      "count": 2,
+      "total_revenue": 90.0,
+      "total_mrr": 0.0
+    },
+    "Maldives": {
+      "count": 2,
+      "total_revenue": 117.0,
+      "total_mrr": 0.0
+    },
+    "Croatia": {
+      "count": 1,
+      "total_revenue": 0.0,
+      "total_mrr": 0.0
+    },
+    "Kenya": {
+      "count": 1,
+      "total_revenue": 24.0,
+      "total_mrr": 0.0
+    }
+  },
+  "by_category": {
+    "E-commerce": {
+      "count": 55,
+      "total_revenue": 9984695.0
+    },
+    "Marketplace": {
+      "count": 36,
+      "total_revenue": 329548.0
+    },
+    "Marketing": {
+      "count": 48,
+      "total_revenue": 1491495.0
+    },
+    "Artificial Intelligence": {
+      "count": 74,
+      "total_revenue": 806937.0
+    },
+    "Security": {
+      "count": 14,
+      "total_revenue": 284668.0
+    },
+    "Analytics": {
+      "count": 47,
+      "total_revenue": 962476.0
+    },
+    "AI": {
+      "count": 324,
+      "total_revenue": 2176389.0
+    },
+    "Education": {
+      "count": 71,
+      "total_revenue": 346467.0
+    },
+    "SaaS": {
+      "count": 67,
+      "total_revenue": 1102985.0
+    },
+    "Social Media": {
+      "count": 32,
+      "total_revenue": 116391.0
+    },
+    "Crypto & Web3": {
+      "count": 6,
+      "total_revenue": 6422.0
+    },
+    "Games": {
+      "count": 8,
+      "total_revenue": 73391.0
+    },
+    "Customer Support": {
+      "count": 15,
+      "total_revenue": 57456.0
+    },
+    "Developer Tools": {
+      "count": 133,
+      "total_revenue": 180056.0
+    },
+    "Design Tools": {
+      "count": 39,
+      "total_revenue": 49131.0
+    },
+    "Travel": {
+      "count": 16,
+      "total_revenue": 86906.0
+    },
+    "Content Creation": {
+      "count": 56,
+      "total_revenue": 107125.0
+    },
+    "Entertainment": {
+      "count": 12,
+      "total_revenue": 76016.0
+    },
+    "Community": {
+      "count": 20,
+      "total_revenue": 62786.0
+    },
+    "Recruiting & HR": {
+      "count": 17,
+      "total_revenue": 19033.0
+    },
+    "Health & Fitness": {
+      "count": 19,
+      "total_revenue": 24847.0
+    },
+    "Sales": {
+      "count": 12,
+      "total_revenue": 11100.0
+    },
+    "Fintech": {
+      "count": 46,
+      "total_revenue": 10010.0
+    },
+    "Legal": {
+      "count": 6,
+      "total_revenue": 4109.0
+    },
+    "Real Estate": {
+      "count": 13,
+      "total_revenue": 77283.0
+    },
+    "Green Tech": {
+      "count": 1,
+      "total_revenue": 441.0
+    },
+    "Utilities": {
+      "count": 9,
+      "total_revenue": 1637.0
+    },
+    "Productivity": {
+      "count": 33,
+      "total_revenue": 48952.0
+    },
+    "News & Magazines": {
+      "count": 6,
+      "total_revenue": 2764.0
+    },
+    "No-Code": {
+      "count": 7,
+      "total_revenue": 5660.0
+    },
+    "IoT & Hardware": {
+      "count": 2,
+      "total_revenue": 0.0
+    }
+  },
+  "top_10_startups": [
+    {
+      "name": "Gumroad",
+      "country": "United States",
+      "total_revenue": 7143938.0,
+      "total_revenue_formatted": "$7,143,938",
+      "website": "https://gumroad.com?ref=trustmrr"
+    },
+    {
+      "name": "easytools",
+      "country": "Poland",
+      "total_revenue": 2703570.0,
+      "total_revenue_formatted": "$2,703,570",
+      "website": "https://easycart.pl?ref=trustmrr"
+    },
+    {
+      "name": "Arcads AI",
+      "country": "France",
+      "total_revenue": 1149801.0,
+      "total_revenue_formatted": "$1,149,801",
+      "website": "https://www.arcads.ai?ref=trustmrr"
+    },
+    {
+      "name": "Stack Influence",
+      "country": "United States",
+      "total_revenue": 995688.0,
+      "total_revenue_formatted": "$995,688",
+      "website": "https://stackinfluence.com?ref=trustmrr"
+    },
+    {
+      "name": "TrimRx",
+      "country": "United States",
+      "total_revenue": 651587.0,
+      "total_revenue_formatted": "$651,587",
+      "website": "https://newsletter.marclou.com/"
+    },
+    {
+      "name": "Hidden Business",
+      "country": "Nepal",
+      "total_revenue": 614094.0,
+      "total_revenue_formatted": "$614,094",
+      "website": "https://newsletter.marclou.com/"
+    },
+    {
+      "name": "Shopquantum",
+      "country": "United States",
+      "total_revenue": 573964.0,
+      "total_revenue_formatted": "$573,964",
+      "website": "https://platform.bestfulfill.com?ref=trustmrr"
+    },
+    {
+      "name": "Rezi LLC",
+      "country": "United States",
+      "total_revenue": 237051.0,
+      "total_revenue_formatted": "$237,051",
+      "website": "https://rezi.ai?ref=trustmrr"
+    },
+    {
+      "name": "1Capture",
+      "country": "United States",
+      "total_revenue": 204208.0,
+      "total_revenue_formatted": "$204,208",
+      "website": "https://www.1capture.io?ref=trustmrr"
+    },
+    {
+      "name": "PressWhizz",
+      "country": "United States",
+      "total_revenue": 195754.0,
+      "total_revenue_formatted": "$195,754",
+      "website": "https://presswhizz.com?ref=trustmrr"
+    }
+  ]
+}
